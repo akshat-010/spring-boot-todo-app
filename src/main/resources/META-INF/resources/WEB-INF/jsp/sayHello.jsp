@@ -1,0 +1,10 @@
+<%-- sayHello.jsp file should be in =>learn-spring-boot/src/main/resources/META-INF/resources/WEB-INF/jsp --%>
+
+<html>
+	<head>
+		<title> My first HTML Page - JSP</title>
+	</head>
+	<body>
+		My first html page with body - JSP
+	</body>
+</html>
